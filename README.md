@@ -2,38 +2,36 @@
 
 Welcome to the **Florida State Roleplay Official Handbook**.
 
-This handbook contains the official information, staff procedures, rules, commands, punishments, training information, and other resources used by Florida State Roleplay.
+This is the central documentation hub for FSRP staff, procedures, rules, commands, training, promotions, and booster information.
 
-> **VC Optional** — Voice chat is optional unless otherwise stated by current server policy.
-
-## Handbook Navigation
-
-Use the navigation menu to find the section you need.
-
-### Staff
-
-Information regarding the FSRP staff structure and Chain of Command.
-
-### Rules & Enforcement
-
-Official punishments and banned roleplay information.
-
-### Operations
-
-Commands, permissions, on-duty procedures, and training information.
-
-### Quota & Promotions
-
-Information regarding staff quotas, promotions, punishments, and retirements.
-
-### Booster Information
-
-Approved booster vehicles and weapons.
+> **Florida State Roleplay | VC Optional**
 
 ---
 
-## Important
+## Staff
 
-Rules and procedures may be updated by FSRP leadership. Always follow the most recent version of the handbook and any official announcements.
+Learn about the FSRP staff hierarchy and Chain of Command.
 
-**Florida State Roleplay | VC Optional**
+## Rules & Enforcement
+
+Review punishments and prohibited roleplay rules.
+
+## Operations
+
+Find staff commands, permissions, on-duty procedures, and training information.
+
+## Quota & Promotions
+
+Review staff quotas, promotions, punishments, and retirements.
+
+## Booster Information
+
+View approved booster vehicles and weapons.
+
+---
+
+### Keep Updated
+
+FSRP policies and procedures may change. Always follow the latest official information provided by FSRP leadership.
+
+**Florida State Roleplay**

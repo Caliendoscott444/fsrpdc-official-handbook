@@ -1,8 +1,8 @@
 ﻿# Booster Vehicles
 
-This page contains the approved booster vehicles for Florida State Roleplay.
+Approved vehicles available through the FSRP booster system.
 
-## Approved Booster Vehicles
+## Vehicles
 
 - Chevlon Corbeta 1M Edition 2014
 - Chevlon Corbeta X08 2014
@@ -16,5 +16,3 @@ This page contains the approved booster vehicles for Florida State Roleplay.
 - Surrey 650S 2016
 - Strugatti Ettore 2020
 - Kovac Heladera 2023
-
-> **Note:** Additional vehicle rules can be added to this page when provided.

@@ -4,7 +4,7 @@
 
 ## Staff
 
-- [Chain of Command](01-Staff/Chain-of-Command.md)
+- [Chain of Command & Staff of the Week](01-Staff/Chain-of-Command.md)
 
 ## Rules & Enforcement
 
@@ -26,4 +26,7 @@
 - [Booster Vehicles](05-Booster-Information/Booster-Vehicles.md)
 - [Booster Weapons](05-Booster-Information/Booster-Weapons.md)
 
+## Additional Information
+
 - [Shoulder to Shoulder](should-to-shoulder.md)
+- [Melony](melony.md)
