@@ -1,12 +1,29 @@
-# FSRP Staff Handbook
+# Florida State Roleplay | VC Optional
 
-* [Welcome](README.md)
-* [Melonly](melony.md)
-* [On Duty Protocols](on-duty-protocols.md)
-* [Commands, Permissions, and Rules](commands-and-permissions-and-rules.md)
-* [Chain of Command and Staff of the Week](chain-of-command-and-staff-of-the-week.md)
-* [Quota, Promotions, Punishments, and Retirements](quota-promotions-punishments-and-retirements..md)
-* [Punishments](punishments.md)
-* [Training Officer Role](training-officer-role.md)
-* [Banned Roleplays, Guns, and Booster Cars](banned-roleplays-guns-and-roleplays.-and-booster-cars..md)
-* [Shoulder to Shoulder](should-to-shoulder.md)
+- [Welcome](README.md)
+
+## Staff
+
+- [Chain of Command](Staff/Chain-of-Command.md)
+
+## Rules & Enforcement
+
+- [Punishments](Rules-and-Enforcement/Punishments.md)
+- [Banned Roleplays](Rules-and-Enforcement/Banned-Roleplays.md)
+
+## Operations
+
+- [On-Duty Protocols](Operations/On-Duty-Protocols.md)
+- [Commands & Permissions](Operations/Commands-and-Permissions.md)
+- [Training Officer Role](Operations/Training-Officer-Role.md)
+
+## Quota & Promotions
+
+- [Quota, Promotions & Retirements](Quota-and-Promotions/Quota-and-Promotions.md)
+
+## Booster Information
+
+- [Booster Vehicles](Booster-Information/Booster-Vehicles.md)
+- [Booster Weapons](Booster-Information/Booster-Weapons.md)
+
+- [Shoulder to Shoulder](should-to-shoulder.md)
