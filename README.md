@@ -1,29 +1,39 @@
-# Welcome
+﻿# Florida State Roleplay | VC Optional
 
-Welcome to the **Florida State Roleplay (FSRP) Staff Handbook**.
+Welcome to the **Florida State Roleplay Official Handbook**.
 
-Your role as a staff member is to help create a safe, immersive, and enjoyable roleplay environment for everyone in the community. Read this handbook in full, then keep it bookmarked as your ongoing reference — it covers everything from day-to-day on-duty conduct to the full chain of command and disciplinary process.
+This handbook contains the official information, staff procedures, rules, commands, punishments, training information, and other resources used by Florida State Roleplay.
 
-> **Do not share this handbook with anyone outside of FSRP staff.** Distributing internal staff documentation to non-staff may result in removal from the team.
+> **VC Optional** — Voice chat is optional unless otherwise stated by current server policy.
 
-## Core Qualities We Value
+## Handbook Navigation
 
-* Respectful communication
-* Strong problem-solving skills
-* Clear and proper grammar
-* Friendly and approachable with all age groups
-* Kindness, consistency, and professionalism
+Use the navigation menu to find the section you need.
 
-## What this handbook covers
+### Staff
 
-* Melonly panel & important links
-* On-duty protocols
-* Commands, permissions, and rules
-* Chain of command & Staff of the Week
-* Quotas, promotions, punishments, and retirements
-* Punishment guide
-* Training Officer role
-* Banned roleplays, guns, and vehicles
-* Shoulder-to-shoulder (backup) procedure
+Information regarding the FSRP staff structure and Chain of Command.
 
-**Last updated:** August 2026
+### Rules & Enforcement
+
+Official punishments and banned roleplay information.
+
+### Operations
+
+Commands, permissions, on-duty procedures, and training information.
+
+### Quota & Promotions
+
+Information regarding staff quotas, promotions, punishments, and retirements.
+
+### Booster Information
+
+Approved booster vehicles and weapons.
+
+---
+
+## Important
+
+Rules and procedures may be updated by FSRP leadership. Always follow the most recent version of the handbook and any official announcements.
+
+**Florida State Roleplay | VC Optional**
